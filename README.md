@@ -35,9 +35,10 @@ Random Forest is run without a fixed `random_state`, so its accuracy can vary by
 ```
 ├── data/
 │   └── Tweets.csv
-├── notebook.ipynb
+├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── notebook.ipynb
 ```
 
 ## How to run
